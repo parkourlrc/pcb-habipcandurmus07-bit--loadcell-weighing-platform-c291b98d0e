@@ -2,7 +2,7 @@
 
 A four-point weighing platform built from scratch: mechanical frame, load cell integration, a custom-designed summing junction board (KiCad), and transmitter calibration.
 
-![Platform overview](docs/images/platform.jpeg)
+![Platform overview](platform.jpeg)
 
 ---
 
@@ -49,7 +49,7 @@ The junction board handles three jobs:
 
 Schematic and PCB source files are in [`/kicad`](kicad/).
 
-![Schematic](docs/images/schematic.png)
+![Schematic](schematic.png)
 
 ---
 
@@ -107,10 +107,9 @@ Working through these in order made one thing clear: on a load cell system the m
 
 ```
 ├── kicad/              KiCad schematic and PCB source files
-├── docs/
-│   ├── images/         Photos and screenshots
-│   └── datasheets/     Load cell and TX11 documentation
-└── calibration/        Calibration records and corner test data
+├── platform.jpeg       Assembled platform
+├── schematic.png       Junction board schematic
+└── README.md
 ```
 
 ---
