@@ -2,7 +2,7 @@
 
 A four-point weighing platform built from scratch: mechanical frame, load cell integration, a custom-designed summing junction board (KiCad), and transmitter calibration.
 
-![Platform overview](docs/images/platform.jpg)
+![Platform overview](docs/images/platform.jpeg)
 
 ---
 
@@ -10,7 +10,7 @@ A four-point weighing platform built from scratch: mechanical frame, load cell i
 
 The system measures weight using four load cells mounted at the corners of an aluminium plate. The cells are wired in parallel through a custom junction board, which sums their outputs into a single differential signal. This signal is read by a **Baykon TX11** analog weight transmitter, which provides the digital readout and process output.
 
-**Platform capacity:** 4 kg (4 × 1 kg)
+**Platform capacity:** 4 kg (4 × 1 kg)  
 **Calibration references:** 500 g and 1 kg
 
 ---
